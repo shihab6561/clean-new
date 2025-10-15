@@ -1,0 +1,15 @@
+nav {
+    display: flex;
+    gap: 29px;
+
+  
+    a {
+      text-decoration: none;
+      font-weight: var(--zo-fw-regular);
+      color: var(--zo-common-gray);
+      &:hover{
+        color: var(--zo-theme-primary);
+    }
+    }
+    
+  }

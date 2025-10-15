@@ -1,0 +1,24 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  
+  // margin-top: 39px;
+  // margin-bottom: 39px;
+  font-size: var(--zo-fz-body-3);
+  line-height: var(--zo-lh-body-4);
+  font-weight: var(--zo-fw-medium);
+
+  
+  .logo {
+    
+    padding-top: 24px;
+    padding-bottom: 24px;
+    img {
+      width: auto;
+      height: 50.28px;
+      margin: 0 12px;
+    }
+  }
+}
